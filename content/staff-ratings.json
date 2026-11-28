@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26T21:40:14Z",
+  "updated": "2026-11-28T20:13:35Z",
   "source": "letterboxd",
   "films": {
     "14th": {
@@ -585,6 +585,11 @@
           "rating": 2.5,
           "watched": "2026-11-26",
           "url": "https://letterboxd.com/dyl_/film/hexed-2026/"
+        },
+        "ray-siddiqi": {
+          "rating": 2.5,
+          "watched": "2026-11-25",
+          "url": "https://letterboxd.com/banjosudswater/film/hexed-2026/"
         }
       },
       "tmdbId": 1538497
