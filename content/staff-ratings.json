@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T20:13:35Z",
+  "updated": "2026-11-29T07:37:27Z",
   "source": "letterboxd",
   "films": {
     "14th": {
@@ -456,6 +456,11 @@
     },
     "fatherland": {
       "ratings": {
+        "andy-funke": {
+          "rating": 1.5,
+          "watched": "2026-11-28",
+          "url": "https://letterboxd.com/andyfunke/film/fatherland-2026/"
+        },
         "dylan-mckercher": {
           "rating": 4.0,
           "watched": "2026-10-17",
@@ -1325,6 +1330,11 @@
           "rating": 3.5,
           "watched": "2026-11-07",
           "url": "https://letterboxd.com/seanmalloy/film/la-bola-negra/"
+        },
+        "sebastian-ochoa": {
+          "rating": 2.5,
+          "watched": "2026-11-28",
+          "url": "https://letterboxd.com/monkeykong84/film/la-bola-negra/"
         },
         "vitor-cecchinato": {
           "rating": 4.5,
