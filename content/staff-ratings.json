@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T02:24:28Z",
+  "updated": "2026-12-03T07:39:34Z",
   "source": "letterboxd",
   "films": {
     "14th": {
@@ -426,6 +426,11 @@
           "watched": "2026-11-24",
           "url": "https://letterboxd.com/banjosudswater/film/elsinore/"
         },
+        "sean-malloy": {
+          "rating": 2.5,
+          "watched": "2026-12-02",
+          "url": "https://letterboxd.com/seanmalloy/film/elsinore/"
+        },
         "vitor-cecchinato": {
           "rating": 3.0,
           "watched": "2026-09-14",
@@ -460,6 +465,11 @@
           "rating": 1.5,
           "watched": "2026-11-28",
           "url": "https://letterboxd.com/andyfunke/film/fatherland-2026/"
+        },
+        "brad-derfner": {
+          "rating": 4.0,
+          "watched": "2026-12-02",
+          "url": "https://letterboxd.com/brenfred/film/fatherland-2026/"
         },
         "dylan-mckercher": {
           "rating": 4.0,
@@ -1303,8 +1313,8 @@
       "ratings": {
         "andy-funke": {
           "rating": 5.0,
-          "watched": "2026-11-06",
-          "url": "https://letterboxd.com/andyfunke/film/la-bola-negra/"
+          "watched": "2026-12-02",
+          "url": "https://letterboxd.com/andyfunke/film/la-bola-negra/1/"
         },
         "brad-derfner": {
           "rating": 4.0,
@@ -1402,8 +1412,8 @@
       "ratings": {
         "andy-funke": {
           "rating": 5.0,
-          "watched": "2026-07-12",
-          "url": "https://boxd.it/zRNY"
+          "watched": "2026-12-02",
+          "url": "https://letterboxd.com/andyfunke/film/the-invite-2026/1/"
         },
         "brad-derfner": {
           "rating": 3.5,
