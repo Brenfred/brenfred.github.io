@@ -28,7 +28,7 @@ prospects:
   - tier: long-shot
     category: sound
   - tier: long-shot
-    category: score
+    category: song
     performer: '"Your God Is Sleeping Song" by Lukas Frank, Storefront Church, and
       The Behemoth! Collective'
 isHero: false
