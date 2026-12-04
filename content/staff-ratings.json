@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T07:39:34Z",
+  "updated": "2026-12-04T07:59:41Z",
   "source": "letterboxd",
   "films": {
     "14th": {
@@ -102,6 +102,11 @@
           "rating": 4.5,
           "watched": "2026-10-04",
           "url": "https://letterboxd.com/mattydraps/film/behemoth-2026/"
+        },
+        "sean-malloy": {
+          "rating": 4.5,
+          "watched": "2026-12-03",
+          "url": "https://letterboxd.com/seanmalloy/film/behemoth-2026/"
         },
         "terence-peterson": {
           "rating": 3.0,
