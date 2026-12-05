@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T07:59:41Z",
+  "updated": "2026-12-05T07:57:14Z",
   "source": "letterboxd",
   "films": {
     "14th": {
@@ -93,6 +93,11 @@
     },
     "behemoth": {
       "ratings": {
+        "brad-derfner": {
+          "rating": 4.0,
+          "watched": "2026-12-03",
+          "url": "https://letterboxd.com/brenfred/film/behemoth-2026/1/"
+        },
         "dylan-mckercher": {
           "rating": 3.5,
           "watched": "2026-10-18",
@@ -426,6 +431,11 @@
     },
     "elsinore": {
       "ratings": {
+        "matt-downs": {
+          "rating": 2.5,
+          "watched": "2026-12-04",
+          "url": "https://letterboxd.com/mattydraps/film/elsinore/"
+        },
         "ray-siddiqi": {
           "rating": 2.5,
           "watched": "2026-11-24",
@@ -908,6 +918,11 @@
     },
     "misty-green": {
       "ratings": {
+        "andy-funke": {
+          "rating": 3.5,
+          "watched": "2026-12-04",
+          "url": "https://letterboxd.com/andyfunke/film/misty-green/"
+        },
         "dylan-mckercher": {
           "rating": 3.5,
           "watched": "2026-10-19",
