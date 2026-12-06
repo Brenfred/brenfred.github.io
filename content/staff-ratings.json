@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:37:18Z",
+  "updated": "2026-12-06T07:43:34Z",
   "source": "letterboxd",
   "films": {
     "14th": {
@@ -93,6 +93,11 @@
     },
     "behemoth": {
       "ratings": {
+        "andy-funke": {
+          "rating": 2.5,
+          "watched": "2026-12-05",
+          "url": "https://letterboxd.com/andyfunke/film/behemoth-2026/"
+        },
         "brad-derfner": {
           "rating": 4.0,
           "watched": "2026-12-03",
@@ -403,6 +408,16 @@
           "url": "https://boxd.it/MDJY"
         }
       }
+    },
+    "dune-part-three": {
+      "ratings": {
+        "matt-downs": {
+          "rating": 3.5,
+          "watched": "2026-12-05",
+          "url": "https://letterboxd.com/mattydraps/film/dune-part-three/"
+        }
+      },
+      "tmdbId": 1170608
     },
     "eisenberg-musical-comedy": {
       "ratings": {
