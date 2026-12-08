@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T02:12:27Z",
+  "updated": "2026-12-08T18:40:33Z",
   "source": "letterboxd",
   "films": {
     "14th": {
@@ -890,6 +890,11 @@
           "watched": "2026-11-17",
           "url": "https://letterboxd.com/banjosudswater/film/josephine-2026/"
         },
+        "sean-malloy": {
+          "rating": 3.5,
+          "watched": "2026-12-07",
+          "url": "https://letterboxd.com/seanmalloy/film/josephine-2026/"
+        },
         "vitor-cecchinato": {
           "rating": 5.0,
           "watched": "2026-01-31",
@@ -1178,6 +1183,11 @@
     },
     "ray-gunn": {
       "ratings": {
+        "brad-derfner": {
+          "rating": 3.5,
+          "watched": "2026-12-07",
+          "url": "https://letterboxd.com/brenfred/film/ray-gunn/"
+        },
         "dylan-mckercher": {
           "rating": 3.0,
           "watched": "2026-10-23",
