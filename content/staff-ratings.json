@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T08:26:25Z",
+  "updated": "2026-12-08T02:12:27Z",
   "source": "letterboxd",
   "films": {
     "14th": {
@@ -452,6 +452,11 @@
     },
     "elsinore": {
       "ratings": {
+        "andy-funke": {
+          "rating": 2.0,
+          "watched": "2026-12-06",
+          "url": "https://letterboxd.com/andyfunke/film/elsinore/"
+        },
         "matt-downs": {
           "rating": 2.5,
           "watched": "2026-12-04",
