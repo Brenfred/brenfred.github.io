@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T11:36:17Z",
+  "updated": "2026-12-10T03:14:42Z",
   "source": "letterboxd",
   "films": {
     "14th": {
@@ -422,6 +422,11 @@
     },
     "dune-part-three": {
       "ratings": {
+        "dylan-mckercher": {
+          "rating": 4.5,
+          "watched": "2026-12-05",
+          "url": "https://letterboxd.com/dyl_/film/dune-part-three/2/"
+        },
         "matt-downs": {
           "rating": 3.5,
           "watched": "2026-12-05",
@@ -447,6 +452,11 @@
           "watched": "2026-10-18",
           "url": "https://letterboxd.com/mattydraps/film/the-debut-2026/"
         },
+        "sebastian-ochoa": {
+          "rating": 4.0,
+          "watched": "2026-12-08",
+          "url": "https://letterboxd.com/monkeykong84/film/the-debut-2026/"
+        },
         "vitor-cecchinato": {
           "rating": 4.5,
           "watched": "2026-10-30",
@@ -461,6 +471,11 @@
           "rating": 2.0,
           "watched": "2026-12-06",
           "url": "https://letterboxd.com/andyfunke/film/elsinore/"
+        },
+        "dylan-mckercher": {
+          "rating": 2.0,
+          "watched": "2026-12-09",
+          "url": "https://letterboxd.com/dyl_/film/elsinore/"
         },
         "matt-downs": {
           "rating": 2.5,
@@ -1067,8 +1082,8 @@
       "ratings": {
         "andy-funke": {
           "rating": 2.5,
-          "watched": "2026-11-08",
-          "url": "https://letterboxd.com/andyfunke/film/possible-love/"
+          "watched": "2026-12-09",
+          "url": "https://letterboxd.com/andyfunke/film/possible-love/1/"
         },
         "dylan-mckercher": {
           "rating": 3.5,
@@ -1208,6 +1223,11 @@
           "rating": 3.0,
           "watched": "2026-12-05",
           "url": "https://letterboxd.com/seanmalloy/film/ray-gunn/"
+        },
+        "sebastian-ochoa": {
+          "rating": 3.0,
+          "watched": "2026-12-08",
+          "url": "https://letterboxd.com/monkeykong84/film/ray-gunn/"
         },
         "vitor-cecchinato": {
           "rating": 5.0,
