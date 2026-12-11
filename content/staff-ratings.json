@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T22:57:45Z",
+  "updated": "2026-12-11T15:17:24Z",
   "source": "letterboxd",
   "films": {
     "14th": {
@@ -960,6 +960,11 @@
     },
     "minotaur": {
       "ratings": {
+        "brad-derfner": {
+          "rating": 3.5,
+          "watched": "2026-12-09",
+          "url": "https://letterboxd.com/brenfred/film/minotaur-2026/"
+        },
         "sebastian-ochoa": {
           "rating": 4.0,
           "watched": "2026-09-15",
@@ -1041,9 +1046,9 @@
     "obsession": {
       "ratings": {
         "andy-funke": {
-          "rating": 3.5,
-          "watched": "2026-06-17",
-          "url": "https://boxd.it/PNqo"
+          "rating": 4.5,
+          "watched": "2026-12-10",
+          "url": "https://letterboxd.com/andyfunke/film/obsession-2025/1/"
         },
         "brad-derfner": {
           "rating": 4.0,
@@ -1274,6 +1279,11 @@
     },
     "rose": {
       "ratings": {
+        "andy-funke": {
+          "rating": 3.5,
+          "watched": "2026-12-10",
+          "url": "https://letterboxd.com/andyfunke/film/rose-2026/"
+        },
         "terence-peterson": {
           "rating": 4.0,
           "watched": "2026-09-26",
@@ -1797,6 +1807,11 @@
           "rating": 2.0,
           "watched": "2026-11-14",
           "url": "https://letterboxd.com/dyl_/film/wicker/"
+        },
+        "matt-downs": {
+          "rating": 4.0,
+          "watched": "2026-12-10",
+          "url": "https://letterboxd.com/mattydraps/film/wicker/"
         },
         "sean-malloy": {
           "rating": 3.5,
