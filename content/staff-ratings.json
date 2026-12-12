@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T15:17:24Z",
+  "updated": "2026-12-12T09:42:27Z",
   "source": "letterboxd",
   "films": {
     "14th": {
@@ -431,6 +431,11 @@
           "rating": 3.5,
           "watched": "2026-12-05",
           "url": "https://letterboxd.com/mattydraps/film/dune-part-three/"
+        },
+        "ray-siddiqi": {
+          "rating": 4.0,
+          "watched": "2026-12-08",
+          "url": "https://letterboxd.com/banjosudswater/film/dune-part-three/"
         }
       },
       "tmdbId": 1170608
@@ -1025,6 +1030,11 @@
           "watched": "2026-10-02",
           "url": "https://letterboxd.com/mattydraps/film/naza/"
         },
+        "ray-siddiqi": {
+          "rating": 4.5,
+          "watched": "2026-12-07",
+          "url": "https://letterboxd.com/banjosudswater/film/naza/"
+        },
         "sean-malloy": {
           "rating": 3.5,
           "watched": "2026-10-13",
@@ -1582,9 +1592,9 @@
     "the-odyssey": {
       "ratings": {
         "andy-funke": {
-          "rating": 4.5,
-          "watched": "2026-07-19",
-          "url": "https://boxd.it/QFQU"
+          "rating": 4.0,
+          "watched": "2026-12-11",
+          "url": "https://letterboxd.com/andyfunke/film/the-odyssey-2026/1/"
         },
         "brad-derfner": {
           "rating": 4.0,
