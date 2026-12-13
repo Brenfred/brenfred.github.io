@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T09:42:27Z",
+  "updated": "2026-12-13T04:35:31Z",
   "source": "letterboxd",
   "films": {
     "14th": {
@@ -965,6 +965,11 @@
     },
     "minotaur": {
       "ratings": {
+        "andy-funke": {
+          "rating": 4.0,
+          "watched": "2026-12-12",
+          "url": "https://letterboxd.com/andyfunke/film/minotaur-2026/"
+        },
         "brad-derfner": {
           "rating": 3.5,
           "watched": "2026-12-09",
@@ -1536,6 +1541,11 @@
           "rating": 3.5,
           "watched": "2026-09-05",
           "url": "https://letterboxd.com/brenfred/film/the-invite-2026/1/"
+        },
+        "dylan-mckercher": {
+          "rating": 4.5,
+          "watched": "2026-12-12",
+          "url": "https://letterboxd.com/dyl_/film/the-invite-2026/1/"
         },
         "ray-siddiqi": {
           "rating": 4.0,
