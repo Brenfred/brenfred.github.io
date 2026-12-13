@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T04:35:31Z",
+  "updated": "2026-12-13T21:50:02Z",
   "source": "letterboxd",
   "films": {
     "14th": {
@@ -457,6 +457,11 @@
           "watched": "2026-10-18",
           "url": "https://letterboxd.com/mattydraps/film/the-debut-2026/"
         },
+        "sean-malloy": {
+          "rating": 4.5,
+          "watched": "2026-12-13",
+          "url": "https://letterboxd.com/seanmalloy/film/the-debut-2026/"
+        },
         "sebastian-ochoa": {
           "rating": 4.0,
           "watched": "2026-12-08",
@@ -836,6 +841,16 @@
           "watched": "2026-10-24",
           "url": "https://letterboxd.com/brenfred/film/ink-2026/"
         },
+        "ray-siddiqi": {
+          "rating": 4.0,
+          "watched": "2026-12-12",
+          "url": "https://letterboxd.com/banjosudswater/film/ink-2026/"
+        },
+        "sean-malloy": {
+          "rating": 4.0,
+          "watched": "2026-12-12",
+          "url": "https://letterboxd.com/seanmalloy/film/ink-2026/"
+        },
         "vitor-cecchinato": {
           "rating": 4.0,
           "watched": "2026-09-15",
@@ -1206,8 +1221,8 @@
         },
         "ray-siddiqi": {
           "rating": 4.0,
-          "watched": "2026-03-26",
-          "url": "https://boxd.it/pEeQ"
+          "watched": "2026-12-11",
+          "url": "https://letterboxd.com/banjosudswater/film/project-hail-mary/2/"
         },
         "sean-malloy": {
           "rating": 5.0,
