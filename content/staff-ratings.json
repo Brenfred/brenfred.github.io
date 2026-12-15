@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T14:22:02Z",
+  "updated": "2026-12-15T14:02:31Z",
   "source": "letterboxd",
   "films": {
     "14th": {
@@ -424,8 +424,8 @@
       "ratings": {
         "dylan-mckercher": {
           "rating": 4.5,
-          "watched": "2026-12-05",
-          "url": "https://letterboxd.com/dyl_/film/dune-part-three/2/"
+          "watched": "2026-12-14",
+          "url": "https://letterboxd.com/dyl_/film/dune-part-three/3/"
         },
         "matt-downs": {
           "rating": 3.5,
@@ -952,9 +952,9 @@
     "michael": {
       "ratings": {
         "andy-funke": {
-          "rating": 1.5,
-          "watched": "2026-04-28",
-          "url": "https://boxd.it/zi5M"
+          "rating": 2.0,
+          "watched": "2026-12-15",
+          "url": "https://letterboxd.com/andyfunke/film/michael-2026/1/"
         },
         "brad-derfner": {
           "rating": 3.0,
@@ -976,7 +976,8 @@
           "watched": "2026-05-08",
           "url": "https://boxd.it/zi5M"
         }
-      }
+      },
+      "tmdbId": 936075
     },
     "minotaur": {
       "ratings": {
@@ -1628,8 +1629,8 @@
         },
         "dylan-mckercher": {
           "rating": 5.0,
-          "watched": "2026-09-05",
-          "url": "https://letterboxd.com/dyl_/film/the-odyssey-2026/5/"
+          "watched": "2026-12-13",
+          "url": "https://letterboxd.com/dyl_/film/the-odyssey-2026/6/"
         },
         "ray-siddiqi": {
           "rating": 5.0,
