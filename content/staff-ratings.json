@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T14:02:31Z",
+  "updated": "2026-12-16T08:39:51Z",
   "source": "letterboxd",
   "films": {
     "14th": {
@@ -422,6 +422,11 @@
     },
     "dune-part-three": {
       "ratings": {
+        "andy-funke": {
+          "rating": 4.0,
+          "watched": "2026-12-15",
+          "url": "https://letterboxd.com/andyfunke/film/dune-part-three/"
+        },
         "dylan-mckercher": {
           "rating": 4.5,
           "watched": "2026-12-14",
