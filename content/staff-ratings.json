@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T08:39:51Z",
+  "updated": "2026-12-17T22:12:16Z",
   "source": "letterboxd",
   "films": {
     "14th": {
@@ -50,6 +50,16 @@
           "url": "https://boxd.it/ZsXm"
         }
       }
+    },
+    "avengers-doomsday": {
+      "ratings": {
+        "vitor-cecchinato": {
+          "rating": 2.5,
+          "watched": "2026-12-17",
+          "url": "https://letterboxd.com/developing_film/film/avengers-doomsday/"
+        }
+      },
+      "tmdbId": 1003596
     },
     "backrooms": {
       "ratings": {
@@ -426,6 +436,11 @@
           "rating": 4.0,
           "watched": "2026-12-15",
           "url": "https://letterboxd.com/andyfunke/film/dune-part-three/"
+        },
+        "brad-derfner": {
+          "rating": 4.0,
+          "watched": "2026-12-15",
+          "url": "https://letterboxd.com/brenfred/film/dune-part-three/"
         },
         "dylan-mckercher": {
           "rating": 4.5,
