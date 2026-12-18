@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T22:12:16Z",
+  "updated": "2026-12-18T05:31:29Z",
   "source": "letterboxd",
   "films": {
     "14th": {
@@ -53,6 +53,16 @@
     },
     "avengers-doomsday": {
       "ratings": {
+        "dylan-mckercher": {
+          "rating": 3.0,
+          "watched": "2026-12-17",
+          "url": "https://letterboxd.com/dyl_/film/avengers-doomsday/"
+        },
+        "matt-downs": {
+          "rating": 3.0,
+          "watched": "2026-12-17",
+          "url": "https://letterboxd.com/mattydraps/film/avengers-doomsday/"
+        },
         "vitor-cecchinato": {
           "rating": 2.5,
           "watched": "2026-12-17",
@@ -980,6 +990,11 @@
           "rating": 3.0,
           "watched": "2026-04-24",
           "url": "https://boxd.it/zi5M"
+        },
+        "dylan-mckercher": {
+          "rating": 5.0,
+          "watched": "2026-12-17",
+          "url": "https://letterboxd.com/dyl_/film/michael-2026/2/"
         },
         "ray-siddiqi": {
           "rating": 4.0,
