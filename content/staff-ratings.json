@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T05:13:04Z",
+  "updated": "2026-12-20T21:43:19Z",
   "source": "letterboxd",
   "films": {
     "14th": {
@@ -11,6 +11,16 @@
         }
       },
       "tmdbId": 1732479
+    },
+    "a-fox-under-a-pink-moon": {
+      "ratings": {
+        "matt-downs": {
+          "rating": 2.5,
+          "watched": "2026-12-20",
+          "url": "https://letterboxd.com/mattydraps/film/a-fox-under-a-pink-moon/"
+        }
+      },
+      "tmdbId": 951018
     },
     "all-of-a-sudden": {
       "ratings": {
@@ -72,6 +82,11 @@
           "rating": 2.5,
           "watched": "2026-12-17",
           "url": "https://letterboxd.com/banjosudswater/film/avengers-doomsday/"
+        },
+        "sean-malloy": {
+          "rating": 3.0,
+          "watched": "2026-12-19",
+          "url": "https://letterboxd.com/seanmalloy/film/avengers-doomsday/"
         },
         "vitor-cecchinato": {
           "rating": 2.5,
@@ -476,6 +491,11 @@
           "rating": 4.0,
           "watched": "2026-12-08",
           "url": "https://letterboxd.com/banjosudswater/film/dune-part-three/"
+        },
+        "sean-malloy": {
+          "rating": 4.0,
+          "watched": "2026-12-19",
+          "url": "https://letterboxd.com/seanmalloy/film/dune-part-three/"
         }
       },
       "tmdbId": 1170608
