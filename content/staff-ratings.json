@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T23:14:06Z",
+  "updated": "2026-12-23T06:10:16Z",
   "source": "letterboxd",
   "films": {
     "14th": {
@@ -498,9 +498,9 @@
           "url": "https://letterboxd.com/banjosudswater/film/dune-part-three/"
         },
         "sean-malloy": {
-          "rating": 4.0,
-          "watched": "2026-12-19",
-          "url": "https://letterboxd.com/seanmalloy/film/dune-part-three/"
+          "rating": 4.5,
+          "watched": "2026-12-22",
+          "url": "https://letterboxd.com/seanmalloy/film/dune-part-three/1/"
         }
       },
       "tmdbId": 1170608
@@ -810,6 +810,11 @@
           "rating": 4.0,
           "watched": "2026-12-06",
           "url": "https://letterboxd.com/dyl_/film/the-hunger-games-sunrise-on-the-reaping/2/"
+        },
+        "matt-downs": {
+          "rating": 4.0,
+          "watched": "2026-12-22",
+          "url": "https://letterboxd.com/mattydraps/film/the-hunger-games-sunrise-on-the-reaping/"
         },
         "ray-siddiqi": {
           "rating": 4.0,
@@ -1479,6 +1484,11 @@
     },
     "tangles": {
       "ratings": {
+        "andy-funke": {
+          "rating": 4.0,
+          "watched": "2026-12-22",
+          "url": "https://letterboxd.com/andyfunke/film/tangles/"
+        },
         "brad-derfner": {
           "rating": 3.0,
           "watched": "2026-07-10",
