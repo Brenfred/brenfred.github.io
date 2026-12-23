@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-23T06:10:16Z",
+  "updated": "2026-12-23T23:08:09Z",
   "source": "letterboxd",
   "films": {
     "14th": {
       "ratings": {
+        "andy-funke": {
+          "rating": 3.0,
+          "watched": "2026-12-23",
+          "url": "https://letterboxd.com/andyfunke/film/14th/"
+        },
         "dylan-mckercher": {
           "rating": 4.0,
           "watched": "2026-10-23",
@@ -1913,6 +1918,16 @@
         }
       },
       "tmdbId": 1084244
+    },
+    "werwulf": {
+      "ratings": {
+        "dylan-mckercher": {
+          "rating": 2.0,
+          "watched": "2026-12-16",
+          "url": "https://letterboxd.com/dyl_/film/werwulf/"
+        }
+      },
+      "tmdbId": 1421903
     },
     "whalefall": {
       "ratings": {
