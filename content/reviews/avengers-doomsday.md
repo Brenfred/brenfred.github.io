@@ -8,7 +8,7 @@ runtime: 150 min
 genre: Super-Hero
 rating: 2.5
 stance: sell
-stanceLabel: Dead On Arrival.
+stanceLabel: Dead On Arrival
 posterSlug: avengers-doomsday
 writer: "[ Writer ]"
 writers:
@@ -18,7 +18,7 @@ deck: >
   Avengers: Doomsday has some fun fight scenes and a few highlight moments, but
   overall the Russos can’t wrangle a horde of disposable characters nor a messy
   story. 
-excerpt: Empty calories on the silver screen, leaving you as empty as it is.
+excerpt: Empty calories on the silver screen, leaving you as empty as it is
 heroImage: https://kotaku.com/app/uploads/2026/08/doom.jpg
 verdictNote: Not Even a Shortlist
 prospects: []
