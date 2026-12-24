@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T23:08:09Z",
+  "updated": "2026-12-24T06:17:03Z",
   "source": "letterboxd",
   "films": {
     "14th": {
@@ -1141,6 +1141,11 @@
     },
     "naza": {
       "ratings": {
+        "andy-funke": {
+          "rating": 3.5,
+          "watched": "2026-12-23",
+          "url": "https://letterboxd.com/andyfunke/film/naza/"
+        },
         "matt-downs": {
           "rating": 4.0,
           "watched": "2026-10-02",
