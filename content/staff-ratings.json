@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T14:00:03Z",
+  "updated": "2026-12-25T06:17:51Z",
   "source": "letterboxd",
   "films": {
     "14th": {
@@ -415,8 +415,8 @@
         },
         "dylan-mckercher": {
           "rating": 4.5,
-          "watched": "2026-10-03",
-          "url": "https://letterboxd.com/dyl_/film/digger-2026/2/"
+          "watched": "2026-12-24",
+          "url": "https://letterboxd.com/dyl_/film/digger-2026/3/"
         },
         "matt-downs": {
           "rating": 3.0,
@@ -517,6 +517,11 @@
     },
     "eisenberg-musical-comedy": {
       "ratings": {
+        "andy-funke": {
+          "rating": 4.5,
+          "watched": "2026-12-24",
+          "url": "https://letterboxd.com/andyfunke/film/the-debut-2026/"
+        },
         "brad-derfner": {
           "rating": 4.0,
           "watched": "2026-10-25",
@@ -621,6 +626,11 @@
           "rating": 4.0,
           "watched": "2026-10-17",
           "url": "https://letterboxd.com/dyl_/film/fatherland-2026/"
+        },
+        "sean-malloy": {
+          "rating": 3.0,
+          "watched": "2026-12-24",
+          "url": "https://letterboxd.com/seanmalloy/film/fatherland-2026/"
         },
         "sebastian-ochoa": {
           "rating": 4.0,
@@ -1935,6 +1945,11 @@
           "rating": 2.0,
           "watched": "2026-12-16",
           "url": "https://letterboxd.com/dyl_/film/werwulf/"
+        },
+        "sean-malloy": {
+          "rating": 4.0,
+          "watched": "2026-12-24",
+          "url": "https://letterboxd.com/seanmalloy/film/werwulf/"
         }
       },
       "tmdbId": 1421903
