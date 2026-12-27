@@ -56,11 +56,11 @@ prospects:
     category: score
   - tier: long-shot
     category: song
-    performer: "\"When I'm Home\""
+    performer: When I'm Home
   - tier: long-shot
     category: supp-actress
     performer: Samantha Morton
-  - tier: long-shot
+  - tier: in-the-mix
     category: supp-actor
     performer: John Leguizamo
 isHero: false
