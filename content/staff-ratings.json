@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T07:18:11Z",
+  "updated": "2026-12-30T06:41:56Z",
   "source": "letterboxd",
   "films": {
     "14th": {
@@ -523,9 +523,9 @@
           "url": "https://letterboxd.com/andyfunke/film/the-debut-2026/"
         },
         "brad-derfner": {
-          "rating": 4.0,
-          "watched": "2026-10-25",
-          "url": "https://letterboxd.com/brenfred/film/the-debut-2026/"
+          "rating": 3.5,
+          "watched": "2026-12-29",
+          "url": "https://letterboxd.com/brenfred/film/the-debut-2026/1/"
         },
         "dylan-mckercher": {
           "rating": 4.0,
@@ -1554,6 +1554,11 @@
           "watched": "2026-07-10",
           "url": "https://letterboxd.com/brenfred/film/tangles/"
         },
+        "dylan-mckercher": {
+          "rating": 2.0,
+          "watched": "2026-12-29",
+          "url": "https://letterboxd.com/dyl_/film/tangles/"
+        },
         "sebastian-ochoa": {
           "rating": 4.0,
           "watched": "2026-09-16",
@@ -1976,6 +1981,11 @@
     },
     "werwulf": {
       "ratings": {
+        "andy-funke": {
+          "rating": 1.0,
+          "watched": "2026-12-29",
+          "url": "https://letterboxd.com/andyfunke/film/werwulf/"
+        },
         "dylan-mckercher": {
           "rating": 2.0,
           "watched": "2026-12-16",
