@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T06:41:56Z",
+  "updated": "2026-12-31T19:56:23Z",
   "source": "letterboxd",
   "films": {
     "14th": {
@@ -1995,6 +1995,11 @@
           "rating": 4.0,
           "watched": "2026-12-24",
           "url": "https://letterboxd.com/seanmalloy/film/werwulf/"
+        },
+        "terence-peterson": {
+          "rating": 4.0,
+          "watched": "2026-12-30",
+          "url": "https://letterboxd.com/jxmmedout/film/werwulf/"
         }
       },
       "tmdbId": 1421903
