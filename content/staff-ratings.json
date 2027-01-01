@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T19:56:23Z",
+  "updated": "2027-01-01T07:06:18Z",
   "source": "letterboxd",
   "films": {
     "14th": {
@@ -511,6 +511,11 @@
           "rating": 4.5,
           "watched": "2026-12-22",
           "url": "https://letterboxd.com/seanmalloy/film/dune-part-three/1/"
+        },
+        "vitor-cecchinato": {
+          "rating": 4.0,
+          "watched": "2026-12-31",
+          "url": "https://letterboxd.com/developing_film/film/dune-part-three/"
         }
       },
       "tmdbId": 1170608
@@ -1240,6 +1245,11 @@
           "rating": 3.0,
           "watched": "2026-10-17",
           "url": "https://letterboxd.com/dyl_/film/once-upon-a-time-in-harlem/"
+        },
+        "sean-malloy": {
+          "rating": 4.5,
+          "watched": "2026-12-31",
+          "url": "https://letterboxd.com/seanmalloy/film/once-upon-a-time-in-harlem/"
         }
       },
       "tmdbId": 1596300
@@ -1474,6 +1484,11 @@
           "rating": 3.5,
           "watched": "2026-12-10",
           "url": "https://letterboxd.com/andyfunke/film/rose-2026/"
+        },
+        "sean-malloy": {
+          "rating": 3.0,
+          "watched": "2026-12-31",
+          "url": "https://letterboxd.com/seanmalloy/film/rose-2026/"
         },
         "terence-peterson": {
           "rating": 4.0,
